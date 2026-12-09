@@ -1,9 +1,14 @@
 CUBRID PDO Driver
 =================
 
+[![English](https://img.shields.io/badge/language-English-orange.svg)](README.md) [![Korean](https://img.shields.io/badge/language-Korean-blue.svg)](README_KR.md)
+
 The official PDO driver (`new PDO("cubrid:...")`) for the [CUBRID](https://www.cubrid.org) database.
 The CUBRID CCI library is included (`cci-src` submodule) and built together with the driver,
 so CUBRID does not need to be installed on the client.
+
+Starting with version 11.3.0.0001, the driver supports only the PHP versions listed below.
+To use PHP 7.4, 7.1 or 5.6, use an earlier version of the driver.
 
 Supported platforms
 -------------------
@@ -27,7 +32,6 @@ Run `pie` without `sudo`; on Windows use `pie.exe` with `--with-php-path=C:\path
 See [build-guide.md](build-guide.md#4-installing-with-pie) for details.
 
 ```
-pie repository:add vcs https://github.com/CUBRID/cubrid-pdo   # once per PHP installation
 pie install cubrid/pdo_cubrid
 pie install cubrid/pdo_cubrid:<version>     # a specific version
 ```
